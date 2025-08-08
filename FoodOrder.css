@@ -1,0 +1,9 @@
+.page-container {
+  background-color: red;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page-title {
+  color: white;
+}
